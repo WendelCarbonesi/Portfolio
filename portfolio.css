@@ -1,0 +1,807 @@
+body {
+    background-color: #110427;
+    scroll-behavior: smooth;
+}
+
+.container-header {
+    background-color: #270d50;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2%;
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    z-index: 999; 
+}
+
+.menu-hamburguer {
+  position: absolute;
+  top: 30px;
+  left: 180px;
+  z-index: 1000;
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+}
+
+.idioma-dropdown {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background-color: #270d50;
+  border: 1px solid white;
+  padding: 10px;
+}
+
+.idioma-dropdown button {
+  background: none;
+  border: none;
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 13px;
+  cursor: pointer;
+  margin: 5px 0;
+}
+
+.idioma-dropdown button:hover {
+  color: rgb(238, 190, 57);
+  transition: color 0.2s;
+}
+
+.wclogo {
+    width: 6%;
+    margin-left: 11%;
+}
+
+.menuNavegacao a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.2s;
+}
+
+.menuNavegacao a:hover {
+  color: rgb(238, 190, 57);
+}
+
+.menuNavegacao {
+    position: absolute;
+    left: 47%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 80px;
+    color: white;
+    font-size: 180%;
+    list-style: none;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.alienlogo {
+    width: 6%;
+    margin-right: 11%;
+}
+
+.container-titulo {
+    width: 50%; 
+    padding: 40px;
+    box-sizing: border-box;
+    color: rgb(255, 255, 255);
+    font-size: 600%;
+    font-family: 'VT323', monospace;
+    text-align: center;
+    margin-top: 9%;
+ }
+
+ 
+ .wendelpixelart {
+    width: 50%;
+    margin-top: 5%;
+ }
+
+ #wendel {
+  scroll-margin-top: px;
+}
+
+ .linha-vertical {
+    width: 2px; 
+    height: 70%; 
+    background-color: white;
+    position: absolute;
+    left: 50%;
+    top: 22%; 
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+.texto-metade-direita {
+  position: absolute;
+  top: 170px;
+  right: 0;
+  width: 41%;
+  height: auto;
+  padding: 45px;
+  box-sizing: border-box;
+  color: white;
+  font-family: 'VT323', monospace;
+  font-size: 600%;
+}
+
+.fullstack {
+  color: rgb(228, 176, 33);
+  display: flex;
+  margin-left: 7%;
+}
+
+.vejamais {
+  margin-top: 15%;
+  padding: 45px;
+  font-size: 75%;
+  margin-left: 10%;
+}
+
+.botao-quadrado {
+  height: 100px;
+  background-color: rgb(238, 190, 57);
+  color: black;
+  border: none;
+  font-family: 'VT323', monospace;
+  font-size: 60%;
+  cursor: pointer;
+  transition: 0.4s;
+  border-radius: 10px;
+  margin-left: 19%;
+  text-decoration:none ;
+  padding: 20px;
+}
+  
+  .botao-quadrado:hover {
+    background-color: gold;
+    transform: scale(1.05);
+    box-shadow: 0 0 12px rgba(255, 255, 0, 0.4);
+  }
+
+  .titulo-quem-sou-eu {
+    box-sizing: border-box;
+    color: rgb(238, 190, 57);
+    font-size: 600%;
+    font-family: 'VT323', monospace;
+    text-align: center;
+    margin-top: 5%; 
+  }
+
+  .texto-quem-sou-eu {
+    box-sizing: border-box;
+    color: rgb(255, 255, 255);
+    font-size: 300%;
+     font-family: 'VT323', monospace;
+    text-align: center;
+    margin-top: 35px;
+    padding-left: 15%;
+    padding-right: 15%;
+  }
+
+  .linha-horizontal0 {
+    width: 60%; 
+    height: 3px; 
+    background-color: white; 
+    margin: 20px auto 0 auto; 
+    box-shadow: 3px 3px 0 black; 
+    margin-top: 20%;
+  }
+
+  .titulo-tecnologias {
+    box-sizing: border-box;
+    color: rgb(238, 190, 57);
+    font-size: 600%;
+    font-family: 'VT323', monospace;
+    text-align: center;
+  }
+  
+  #tecnologias {
+  scroll-margin-top: 180px;
+}
+
+  .linha-horizontal {
+  width: 60%; 
+  height: 3px; 
+  background-color: white; 
+  margin: 20px auto 0 auto; 
+  box-shadow: 3px 3px 0 black; 
+}
+
+  .lista-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 6%;
+  }
+
+  .head-neobrutal {
+    background-color: rgb(238, 190, 57);
+    color: black;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 136%;
+    padding: 10px 15px;
+    font-weight: bold;
+    box-shadow: 4px 4px 0 black;
+    margin-bottom: 25px;
+    text-align: center;
+  }
+  
+  .lista-linguagens{
+    background-color: rgba(128, 128, 128, 0.329); 
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    border: 3px solid black;
+    box-shadow: 6px 6px 0 black;
+    font-family: 'Orbitron', sans-serif;
+    height: 200px;
+    width: 11%;
+    border-radius: 10px;
+  }
+  
+  .lista-idiomas {
+    background-color: rgba(128, 128, 128, 0.329); 
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    border: 3px solid black;
+    box-shadow: 6px 6px 0 black;
+    font-family: 'Orbitron', sans-serif;
+    height: 200px;
+    width: 11%;
+    border-radius: 10px;
+  }
+
+  .htmllogo {
+    width: 60%;
+    align-items: center;
+    margin-left: 20%;
+  }
+
+  .csslogo {
+    width: 60%;
+    align-items: center;
+    margin-left: 20%;
+  }
+
+  .jslogo {
+    width: 60%;
+    margin-left: 20%;
+  }
+
+  .csharplogo {
+    width: 60%;
+    margin-left: 20%;
+    text-align: center;
+  }
+
+  .linha-horizontal3 {
+    width: 60%; 
+    height: 3px; 
+    background-color: white; 
+    margin: 20px auto 0 auto; 
+    box-shadow: 3px 3px 0 black; 
+    margin-top: 20%; 
+  }
+
+  .titulo-projetos {
+    box-sizing: border-box;
+    color: rgb(238, 190, 57);
+    font-size: 600%;
+    font-family: 'VT323', monospace;
+    text-align: center;
+  }
+
+  #projetos {
+  scroll-margin-top: 180px;
+}
+
+  .linha-horizontal2 {
+    width: 60%; 
+    height: 3px; 
+    background-color: white; 
+    margin: 20px auto 0 auto; 
+    box-shadow: 3px 3px 0 black; 
+    margin-bottom: 6%;
+  }
+
+    .head-projeto {
+    background-color: rgb(238, 190, 57);
+    color: black;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 136%;
+    padding: 10px 15px;
+    font-weight: bold;
+    box-shadow: 4px 4px 0 black;
+    margin-bottom: 25px;
+  }
+  
+  .lista-projeto{
+    background-color: rgba(128, 128, 128, 0.329); 
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    border: 3px solid black;
+    box-shadow: 6px 6px 0 black;
+    font-family: 'Orbitron', sans-serif;
+    height: 300px;
+    width: 18%;
+    margin-left: 20%;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    transition: all 0.3s ease;
+  }
+
+  .jogo_numero {
+  width: 100%;
+  filter: brightness(60%); 
+  transition: all 0.3s ease;
+  border-radius: 10px;
+  box-shadow: 0 0 0 transparent;
+  margin-bottom: 20px;
+  }
+
+  .jogo_numero:hover {
+  filter: brightness(100%); 
+  box-shadow: 0 0 20px 4px #facc15; 
+  transform: scale(1.02); 
+}
+
+.botao-vejamais {
+    background-color: rgb(238, 190, 57);
+    color: black;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 136%;
+    padding: 5px 10px;
+    transition: 0.4s;
+    display: flex;
+    justify-content: center;
+    margin-left: 19%;
+    margin-right: 20%;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.botao-vejamais:hover {
+    background-color: gold;
+    box-shadow: 0 0 12px rgba(255, 255, 0, 0.4);
+    
+  }
+  
+
+  footer{
+    text-align: center;
+    background-color: #270d50;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+#imgfooter {
+    width: 5%;
+}
+
+#contato {
+    color: rgb(238, 190, 57);
+    font-size: 25px;
+    margin-top: 20px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+#imgfooter_contato {
+    width: 3.1%;
+    margin-top: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+#imgfooter_contato_wpp {
+    width: 3%;
+    margin-top: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+#assinatura {
+  color: rgb(255, 255, 255);
+    font-size: 15px;
+    margin-top: 20px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+
+/* Tablet */
+@media screen and (max-width: 1024px) {
+   .menuNavegacao {
+        gap: 60px;
+        font-size: 160%;
+    }
+
+    .menu-hamburguer {
+    position: absolute;
+    top: 30px;
+    left: 40px;
+    font-size: 40px;
+  }
+
+  .alienlogo {
+    display: none;
+  }  
+  
+  .container-titulo {
+    width: 100%;
+    font-size: 400%;
+    margin-top: 20%;
+    padding: 20px;
+  }
+
+  .wendelpixelart {
+    width: 50%;
+    margin: 20px auto;
+    display: block;
+  }
+
+  .linha-vertical {
+    display: none; 
+  }
+
+  .texto-metade-direita {
+    position: static;
+     width: 100%;
+    font-size: 400%;
+    text-align: center;
+    margin-top: 10px;
+    padding: 20px;
+  }
+
+.fullstack {
+  color: rgb(228, 176, 33);
+  margin-left: 33%;
+  margin-bottom: 45px;
+}
+
+.vejamais {
+  display: none;
+}
+
+  .botao-quadrado {
+  font-size: 90%;
+    width: 90%;
+    margin-right: 21%;
+  }
+
+    .titulo-quem-sou-eu {
+      margin-top: 30%;
+    }
+
+      .texto-quem-sou-eu {
+        font-size: 300%;
+        padding: 20px;
+        margin: 20px auto;
+        max-width: 90%;
+        background-color: rgba(128, 128, 128, 0.329);
+        color: white;
+        border: 3px solid black;
+        box-shadow: 6px 6px 0 black;
+        font-family: 'VT323', monospace;
+        border-radius: 10px;
+        }
+
+
+    .lista-container {
+    Display: flex;
+    flex-wrap: wrap;      
+    justify-content: center;
+    gap: 20px;  
+  }
+
+  .lista-linguagens,
+  .lista-idiomas {
+    width: 70%;
+    height: auto;
+  }
+
+  .titulo-tecnologias,
+  .titulo-projetos {
+    font-size: 600%;
+  }
+
+  .lista-linguagens,
+.lista-idiomas {
+  background-color: rgba(128, 128, 128, 0.329); 
+  color: rgb(255, 255, 255);
+  padding: 10px;
+  border: 3px solid black;
+  box-shadow: 6px 6px 0 black;
+  font-family: 'Orbitron', sans-serif;
+  border-radius: 10px;
+  width: 30%;
+  height: 240px;
+  margin-bottom: 3%;
+}
+
+  .head-neobrutal {
+  background-color: rgb(238, 190, 57);
+  color: black;
+  font-size: 150%;
+  padding: 10px 15px;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: bold;
+  box-shadow: 4px 4px 0 black;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+  .htmllogo {
+    width: 68%;
+    align-items: center;
+    margin-left: 15%;
+  }
+
+    .csslogo {
+    width: 68%;
+    align-items: center;
+    margin-left: 15%;
+  }
+
+    .jslogo {
+    width: 68%;
+    align-items: center;
+    margin-left: 15%;
+  }
+
+    .csharplogo {
+    width: 68%;
+    margin-left: 15%;
+    margin-top: 10px;
+  }
+
+  .linha-horizontal,
+  .linha-horizontal0,
+  .linha-horizontal2,
+  .linha-horizontal3 {
+    width: 80%;
+  }
+
+   .head-projeto {
+    background-color: rgb(238, 190, 57);
+    color: black;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 250%;
+    padding: 10px 15px;
+    font-weight: bold;
+    box-shadow: 4px 4px 0 black;
+    margin-bottom: 25px;
+  }
+  
+  .lista-projeto{
+    background-color: rgba(128, 128, 128, 0.329); 
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    border: 3px solid black;
+    box-shadow: 6px 6px 0 black;
+    font-family: 'Orbitron', sans-serif;
+    height: 550px;
+    width: 60%;
+    margin-left: 20%;
+    border-radius: 10px;
+    margin-bottom: 15%;
+  }
+
+    .htmllogo,
+    .csslogo,
+    .jslogo,
+    .csharplogo {
+        width: 56%;
+        margin-left: 20%;
+       
+    }
+
+     #imgfooter_contato,
+  #imgfooter_contato_wpp {
+    width: 7%;
+  }
+}
+
+/* Celular */
+@media screen and (max-width: 768px) {
+  .container-header {
+    height: 80px;
+    padding: 0 5%;
+  }
+
+  .menuNavegacao {
+    display: none; 
+  }
+
+  .menu-hamburguer {
+    position: absolute;
+    top: 25px;
+    left: 20px;
+    font-size: 30px;
+  }
+
+  .alienlogo {
+   display: none;
+  }
+
+  .container-titulo {
+    width: 100%;
+    font-size: 280%;
+    margin-top: 120px;
+    padding: 20px;
+  }
+
+  .wendelpixelart {
+    width: 70%;
+    margin: 20px auto;
+    display: block;
+  }
+
+  .linha-vertical {
+    display: none; 
+  }
+
+  .texto-metade-direita {
+    position: static;
+    width: 100%;
+    font-size: 250%;
+    text-align: center;
+    margin-top: 10px;
+    padding: 20px;
+  }
+
+.fullstack {
+  color: rgb(228, 176, 33);
+  margin-left: 27%;
+  margin-bottom: 45px;
+}
+
+.vejamais {
+  display: none;
+}
+
+  .botao-quadrado {
+  font-size: 85%;
+    width: 85%;
+    margin-right: 20.5%;
+  }
+
+  .titulo-quem-sou-eu {
+    margin-top: 34%;
+    font-size: 250%;
+  }
+
+  .texto-quem-sou-eu {
+  font-size: 150%;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 90%;
+  background-color: rgba(128, 128, 128, 0.329);
+  color: white;
+  border: 3px solid black;
+  box-shadow: 6px 6px 0 black;
+  font-family: 'VT323', monospace;
+  border-radius: 10px;
+  }
+
+  .lista-container {
+    Display: flex;
+    flex-wrap: wrap;      
+    justify-content: center;
+    gap: 20px;  
+  }
+
+  .lista-linguagens,
+  .lista-idiomas {
+    width: 70%;
+    height: auto;
+  }
+
+  .titulo-tecnologias,
+  .titulo-projetos {
+    font-size: 300%;
+  }
+
+  .lista-linguagens,
+.lista-idiomas {
+  background-color: rgba(128, 128, 128, 0.329); 
+  color: rgb(255, 255, 255);
+  padding: 10px;
+  border: 3px solid black;
+  box-shadow: 6px 6px 0 black;
+  font-family: 'Orbitron', sans-serif;
+  border-radius: 10px;
+  width: 30%;
+  height: 140px;
+  margin-bottom: 3%;
+}
+
+  .head-neobrutal {
+  background-color: rgb(238, 190, 57);
+  color: black;
+  font-size: 110%;
+  padding: 10px 15px;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: bold;
+  box-shadow: 4px 4px 0 black;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+  .htmllogo {
+    width: 68%;
+    align-items: center;
+    margin-left: 15%;
+  }
+
+    .csslogo {
+    width: 68%;
+    align-items: center;
+    margin-left: 15%;
+  }
+
+    .jslogo {
+    width: 68%;
+    align-items: center;
+    margin-left: 15%;
+  }
+
+    .csharplogo {
+    width: 65%;
+    align-items: center;
+    margin-left: 17%;
+    display: block;
+    margin-bottom: 100px;
+
+  }
+
+  .linha-horizontal,
+  .linha-horizontal2 {
+    width: 80%;
+  }
+
+  .head-projeto {
+    background-color: rgb(238, 190, 57);
+    color: black;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 99%;
+    padding: 10px 15px;
+    font-weight: bold;
+    box-shadow: 4px 4px 0 black;
+    margin-bottom: 25px;
+  }
+  
+  .lista-projeto{
+    background-color: rgba(128, 128, 128, 0.329); 
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    border: 3px solid black;
+    box-shadow: 6px 6px 0 black;
+    font-family: 'Orbitron', sans-serif;
+    height: 270px;
+    width: 70%;
+    margin-left: 10%;
+    border-radius: 10px;
+    margin-bottom: 15%;
+  }
+
+  .linha-horizontal0,
+  .linha-horizontal3 {
+    width: 80%;
+    margin-top: 35%;
+  }
+
+  footer {
+    padding: 30px 10px;
+  }
+
+  #imgfooter_contato,
+  #imgfooter_contato_wpp {
+    width: 10%;
+  }
+}

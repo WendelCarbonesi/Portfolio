@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <link rel="shortcut icon" href="imagens/alieniconblack.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <title>WC</title>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="css-reset.css">
+
+  </head>
+
+  <body>
+    <header>
+        <div class="container-header">
+          
+          <div class="menu-hamburguer" onclick="toggleMenu()">
+          <span>☰</span>
+          <div class="idioma-dropdown" id="idiomaDropdown">
+            <button onclick="mudarIdioma('pt')">Português</button>
+            <button onclick="mudarIdioma('en')">English</button>
+          </div>
+        </div>
+          
+          <nav>
+            <ul class="menuNavegacao">
+              <li><a href="#wendel">Wendel</a></li>
+              <li><a href="#tecnologias" data-i18n="techbutton">Tecnologias</a></li>
+              <li><a href="#projetos"  data-i18n="projectsbutton">Projetos</a></li>
+            </ul>
+          </nav>
+          <img src="imagens/wclogo.png" class="alienlogo">
+        </div>
+
+        <div class="menu-hamburguer">
+      </header>
+
+      <div class="container-titulo">
+        <h1 data-i18n="hello">Hello World,<br>eu sou Wendel</h1>
+        <img src="imagens/wendelpixelart.png" class="wendelpixelart">
+      </div>
+
+      <div class="linha-vertical"></div>
+
+      <div class="texto-metade-direita">
+        <h1 data-i18n="developer">Desenvolvedor</h1>
+        <h1  data-i18n="full" class="fullstack" >Full Stack</h1>
+        <h1  data-i18n="vejamais" class="vejamais">Veja mais</h1>
+        <a href="https://www.linkedin.com/in/wendel-carbonesi-b6b9a0295/" target="_blank" rel="noopener noreferrer" class="botao-quadrado">LinkedIn</a>
+      </div>
+
+      <div class="quem sou eu">
+        <h1 id="wendel" data-i18n="about" class="titulo-quem-sou-eu">Quem sou eu?</h1>
+        <h1 data-i18n="abouttext" class="texto-quem-sou-eu">Formado em Análise e Desenvolvimento de Sistemas, com conhecimento e experiência em desenvolvimento web. Atualmente, aprofundo meus estudos em back-end por meio de projetos desafiadores que expandem minhas habilidades. Atuei como estagiário na área de TI por 7 meses dando suporte técnico, fazendo reparo de sistemas e máquinas. Estou sempre em busca de aprender novas tecnologias e aumentar meu conhecimento.</h1>
+      </div>
+
+      <div class="linha-horizontal0"></div>
+
+       <h1 id="tecnologias" data-i18n="tech" class="titulo-tecnologias">Tecnologias</h1>
+
+      <div class="linha-horizontal"></div>
+
+      <div class="lista-container">
+            <div class="lista-linguagens">
+              <div class="head-neobrutal">HTML</div>
+              <img src="imagens/htmllogo.png" class="htmllogo">
+            </div>
+
+            <div class="lista-idiomas">
+              <div class="head-neobrutal">CSS</div>
+              <img src="imagens/csslogo.png" class="csslogo">
+            </div>
+          
+            <div class="lista-idiomas">
+              <div class="head-neobrutal">JS</div>
+              <img src="imagens/jslogo.png" class="jslogo">
+            </div>
+
+          <div class="lista-idiomas">
+            <div class="head-neobrutal">C#</div>
+        <img src="imagens/csharplogo.png" class="csharplogo">
+          </div>
+    </div>
+    
+    <div class="linha-horizontal3"></div>
+       <h1 id="projetos" data-i18n="projects" class="titulo-projetos">Projetos</h1>
+    <div class="linha-horizontal2"></div>
+
+
+    <div class="lista-projeto">
+              <div class="head-projeto">Jogo do Número Secreto</div>
+              <img src="imagens/projeto_numero.jpg" class="jogo_numero">
+              <a href="https://wendelcarbonesi.github.io/Jogo-do-n-mero-secreto/" target="_blank" rel="noopener noreferrer" class="botao-vejamais">Veja Mais</a>
+      </div>
+
+    <footer>
+      <h1 id="contato" data-i18n="callme">Fale comigo!</h1>
+
+       <a href="https://wa.link/99rfz5" target="_blank">
+      <img id="imgfooter_contato_wpp" src="imagens/whatsapp_icon.png">
+      </a>
+
+      <a href="mailto:wendelcarbonesi@gmail.com" target="_blank">
+      <img id="imgfooter_contato" src="imagens/email_icon.png">
+      </a>
+
+      <a href="curriculo.pdf" download target="_blank">
+      <img id="imgfooter_contato" src="imagens/doc_icon.png">
+      </a>
+
+      <h1 id="assinatura">Wendel Carbonesi 2025</h1>
+    </footer>
+
+    <!--Script menu de âncra--> 
+    <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener("click", function (e) {
+        e.preventDefault();
+
+        const target = document.querySelector(this.getAttribute("href"));
+        if (!target) return;
+
+        const targetPosition = target.getBoundingClientRect().top + window.scrollY - 200; 
+        const startPosition = window.scrollY;
+        const distance = targetPosition - startPosition;
+        const duration = 300; // Duração da transição
+        let start = null;
+
+        function animation(currentTime) {
+          if (start === null) start = currentTime;
+          const progress = currentTime - start;
+          const ease = Math.min(progress / duration, 1);
+          window.scrollTo(0, startPosition + distance * ease);
+          if (progress < duration) requestAnimationFrame(animation);
+        }
+
+        requestAnimationFrame(animation);
+      });
+    });
+  });
+</script>
+
+    <!-- Menu Hamburguer-->
+<script>
+  function toggleMenu() {
+    const menu = document.getElementById('idiomaDropdown');
+    menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+  }
+
+  // Fecha o menu se clicar fora dele
+  document.addEventListener('click', function (e) {
+    const menu = document.getElementById('idiomaDropdown');
+    const hamburguer = document.querySelector('.menu-hamburguer');
+
+    if (!hamburguer.contains(e.target)) {
+      menu.style.display = 'none';
+    }
+  });
+</script>
+
+   
+<script>
+  const traducoes = {
+    pt: {
+      techbutton: "Tecnologias",
+      projectsbutton: "Projetos",
+      hello: "Hello World,<br>eu sou Wendel",
+      developer: "Desenvolvedor",
+      full: "Full Stack",
+      vejamais: "Veja mais",
+      about: "Quem sou eu?",
+      abouttext: "Formado em Análise e Desenvolvimento de Sistemas, com conhecimento e experiência em desenvolvimento web. Atualmente, aprofundo meus estudos em back-end por meio de projetos desafiadores que expandem minhas habilidades. Atuei como estagiário na área de TI por 7 meses dando suporte técnico, fazendo reparo de sistemas e máquinas. Estou sempre em busca de aprender novas tecnologias e aumentar meu conhecimento.",
+      tech: "Tecnologias",
+      projects: "Projetos",
+      callme: "Fale comigo!",
+    },
+    en: {
+      techbutton: "Technologies",
+      projectsbutton: "Projects",
+      hello: "Hello World,<br>I am Wendel",
+      developer: "Full Stack",
+      full: "Developer",
+      vejamais: "See more",
+      about: "Who am I?",
+      abouttext: "Graduated in Systems Analysis and Development, with knowledge and experience in web development. I'm currently deepening my back-end studies through challenging projects that expand my skills. I worked as an IT intern for seven months providing technical support and repairing systems and machines. I'm always seeking to learn new technologies and expand my knowledge.",
+      tech: "Technologies",
+      projects: "Projects",
+      callme: "Contact me!",
+    }
+  };
+
+  function mudarIdioma(idioma) {
+    const largura = window.innerWidth;
+    const isMobile = largura <= 768;
+    const isTablet = largura > 768 && largura <= 1024;
+    const isDesktop = largura > 1024;
+
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const chave = el.getAttribute('data-i18n');
+      let traducao = traducoes[idioma][chave];
+
+      if (!traducao) {
+        console.warn(`Tradução ausente para a chave: ${chave}`);
+        return;
+      }
+
+      if (traducao.includes('<br>')) {
+        el.innerHTML = traducao;
+      } else {
+        el.textContent = traducao;
+      }
+
+      // ajustes de CSS para EN
+      if (idioma === 'en') {
+        if (chave === 'vejamais') {
+          if (isMobile) el.style.marginLeft = '70px';
+          if (isTablet) el.style.marginLeft = '80px';
+          if (isDesktop) el.style.marginLeft = '90px';
+        }
+        if (chave === 'full') {
+          if (isMobile) {
+            el.style.marginLeft = '30%';
+            el.style.marginRight = '';
+          } else if (isTablet) {
+            el.style.marginLeft = '35%'; // tablet
+            el.style.marginRight = '';
+          } else if (isDesktop) {
+            el.style.marginLeft = '12%'; 
+            el.style.marginRight = '';
+          }
+        }
+        if (chave === 'developer') {
+          if (isMobile) {
+            el.style.marginLeft = '';
+            el.style.marginRight = '';
+          } else if (isTablet) {
+            el.style.marginLeft = '3%'; // tablet
+            el.style.marginRight = '';
+          } else if (isDesktop) {
+            el.style.marginLeft = '9%';
+            el.style.marginRight = '';
+          }
+        }
+      } else {
+        // reset para PT
+        if (chave === 'vejamais' || chave === 'full' || chave === 'developer') {
+          el.style.marginLeft = '';
+          el.style.marginRight = '';
+          el.style.color = '';
+          el.style.fontStyle = '';
+        }
+      }
+    });
+  }
+
+  // Atualizar quando a tela for redimensionada
+  window.addEventListener('resize', () => {
+    const currentLang = document.documentElement.getAttribute('lang') || 'pt';
+    mudarIdioma(currentLang);
+  });
+</script>
+
+</body>      
